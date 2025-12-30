@@ -105,6 +105,9 @@ ANALISIS:
    Ambos encontraron la MISMA ruta optima (9.29 km)
 ```
 
+<img width="1275" height="663" alt="image" src="https://github.com/user-attachments/assets/a8e6573c-d6d9-4cda-a5a7-a9a150bffde5" />
+
+
 ### 3. A* con Datos en Tiempo Real
 
 ```bash
@@ -163,6 +166,7 @@ RECORRIDO:
     7. SOUTH WOODFORD
     8. WOODFORD  (Destino)
 ```
+<img width="1274" height="663" alt="image" src="https://github.com/user-attachments/assets/3939ff22-f796-4d8e-a56f-48ce50bde23a" />
 
 ## Algoritmos Implementados
 
