@@ -1,5 +1,5 @@
 # Outputs generados
-outputs/*.html
+*.html
 
 # Python
 __pycache__/
